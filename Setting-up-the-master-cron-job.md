@@ -12,6 +12,17 @@ WebEngine CMS utilizes cron jobs (scheduled tasks) to keep your website informat
 
 ***
 
+## Add the master cron job to cPanel + File Locker (flock) -- recommended
+
+1. Log-in to your cPanel account
+2. Navigate to Advanced -> Cron Jobs
+3. Scroll down to "Add New Cron Job"
+4. Select the common setting "Once Per Minute"
+5. Add WebEngine's master cron path inside the "Command" field:
+`/usr/bin/flock -n /tmp/webengine.lock /usr/bin/php -q /home/PATH_TO_YOUR_WEBENGINE_FILES/includes/cron/cron.php >/dev/null`
+
+***
+
 
 ## Add the master cron job to Webmin
 1. Log-in to your Webmin panel
