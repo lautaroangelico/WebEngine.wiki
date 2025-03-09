@@ -1,7 +1,3 @@
-# How to add SQLSRV drivers to XAMPP 8.2.12<br>
-
-<br>
-
 1. Download and Install XAMPP 8.2.12 / PHP 8.2.12<br>
 [https://www.apachefriends.org/download.html](https://www.apachefriends.org/download.html)
 
