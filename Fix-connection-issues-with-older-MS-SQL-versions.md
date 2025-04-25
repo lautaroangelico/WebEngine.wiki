@@ -8,7 +8,7 @@ If that is the case, this Wiki page provides several options to help you resolve
 ***
 
 
-### Using PHP PDO DBLIB driver (Debian/ubuntu)
+### Using PHP PDO DBLIB driver (Debian/Ubuntu)
 1. Make sure you have the FreeTDS package installed
 ```
 apt install freetds-bin
